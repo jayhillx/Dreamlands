@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/cube_column",
-  "textures": {
-    "end": "dreamlands:block/stripped_evergreen_log",
-    "side": "dreamlands:block/stripped_evergreen_log"
-  }
-}

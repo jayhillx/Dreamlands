@@ -1,7 +1,0 @@
-{
-  "parent": "dreamlands:block/template_hyacinth_3",
-  "render_type": "minecraft:cutout",
-  "textures": {
-    "flower": "dreamlands:block/purple_hyacinth_flower"
-  }
-}

@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "count": 1,
-  "ingredient": {
-    "item": "dreamlands:mossy_cobbled_dreamstone"
-  },
-  "result": "dreamlands:mossy_cobbled_dreamstone_wall"
-}

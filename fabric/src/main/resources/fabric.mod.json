@@ -1,0 +1,42 @@
+{
+	"schemaVersion": 1,
+	"id": "${mod_id}",
+	"version": "${mod_version}",
+	"name": "${mod_name}",
+	"description": "${mod_description}",
+	"authors": [
+		"${mod_authors}"
+	],
+	"contact": {
+		"homepage": "${mod_page_url}",
+		"sources": "${mod_github_url}"
+	},
+	"license": "${mod_license}",
+	"icon": "logo.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.mysticsbiomes.fabric.MysticsBiomesFabric"
+		],
+		"client": [
+			"com.mysticsbiomes.fabric.MysticsBiomesFabric"
+		],
+		"terrablender": [
+			"com.mysticsbiomes.fabric.MysticsBiomesFabric"
+		],
+		"jei_mod_plugin": [
+			"com.mysticsbiomes.integration.jei.MysticJeiPlugin"
+		]
+	},
+	"mixins": [
+		"${mod_id}.mixins.json",
+		"${mod_id}.fabric.mixins.json"
+	],
+	"depends": {
+		"java": ">=17",
+		"minecraft": "~${minecraft_version}",
+		"fabricloader": ">=${fabric_loader_version}",
+		"terrablender": ">=${terrablender_version}"
+	},
+	"accessWidener": "${mod_id}.accesswidener"
+}

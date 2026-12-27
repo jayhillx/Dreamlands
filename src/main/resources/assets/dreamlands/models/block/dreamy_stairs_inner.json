@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "dreamlands:block/dreamy_planks",
-    "side": "dreamlands:block/dreamy_planks",
-    "top": "dreamlands:block/dreamy_planks"
-  }
-}

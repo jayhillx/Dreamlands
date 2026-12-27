@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "dreamlands:block/cobbled_dreamstone",
-    "side": "dreamlands:block/cobbled_dreamstone",
-    "top": "dreamlands:block/cobbled_dreamstone"
-  }
-}

@@ -1,0 +1,51 @@
+plugins {
+    id "fabric-loom" version "1.7-SNAPSHOT"
+}
+
+base.archivesName.set("${mod_id}-fabric")
+
+loom {
+    def file = project(":Common").file("src/main/resources/${mod_id}.accesswidener")
+    if (file.exists() && file.text.trim()) {
+        accessWidenerPath = file
+    }
+
+    mixin {
+        defaultRefmapName.set("${project.mod_id}.refmap.json")
+    }
+
+    runs {
+        client {
+            client()
+            setConfigName("[Fabric] Client")
+            ideConfigGenerated(true)
+            runDir("run")
+        }
+
+        server {
+            server()
+            setConfigName("[Fabric] Server")
+            ideConfigGenerated(true)
+            runDir("run")
+        }
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    mappings loom.officialMojangMappings()
+    compileOnly project(":Common")
+    implementation "com.electronwill.night-config:core:3.6.7"
+    implementation "com.electronwill.night-config:toml:3.6.7"
+
+    modImplementation "net.fabricmc:fabric-loader:${project.fabric_loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+}
+
+processResources {
+    from project(":Common").sourceSets.main.resources
+}
+
+tasks.withType(JavaCompile) {
+    source(project(":Common").sourceSets.main.allSource)
+}

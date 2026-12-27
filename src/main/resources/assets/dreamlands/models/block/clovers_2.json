@@ -1,7 +1,0 @@
-{
-  "parent": "dreamlands:block/template_clover_2",
-  "render_type": "minecraft:cutout",
-  "textures": {
-    "flowerbed": "dreamlands:block/clovers"
-  }
-}

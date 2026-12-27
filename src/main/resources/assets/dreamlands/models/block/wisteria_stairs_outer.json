@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/outer_stairs",
-  "textures": {
-    "bottom": "dreamlands:block/wisteria_planks",
-    "side": "dreamlands:block/wisteria_planks",
-    "top": "dreamlands:block/wisteria_planks"
-  }
-}
