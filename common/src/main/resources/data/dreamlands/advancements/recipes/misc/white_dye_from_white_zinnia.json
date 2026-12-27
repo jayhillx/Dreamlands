@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "dreamlands:white_dye_from_white_zinnia"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_white_zinnia": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dreamlands:white_zinnia"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_white_zinnia",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "dreamlands:white_dye_from_white_zinnia"
+    ]
+  },
+  "sends_telemetry_event": false
+}

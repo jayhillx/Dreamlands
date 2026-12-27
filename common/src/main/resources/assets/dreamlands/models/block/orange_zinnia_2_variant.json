@@ -1,0 +1,8 @@
+{
+  "parent": "dreamlands:block/template_zinnia_2_variant",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "flower_layer1": "dreamlands:block/orange_zinnia_flower_layer1",
+    "flower_layer2": "dreamlands:block/orange_zinnia_flower_layer2"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=east,amount=1": {
+      "model": "dreamlands:block/pink_puffball_1",
+      "y": 90
+    },
+    "facing=east,amount=2": {
+      "model": "dreamlands:block/pink_puffball_2",
+      "y": 90
+    },
+    "facing=north,amount=1": {
+      "model": "dreamlands:block/pink_puffball_1"
+    },
+    "facing=north,amount=2": {
+      "model": "dreamlands:block/pink_puffball_2"
+    },
+    "facing=south,amount=1": {
+      "model": "dreamlands:block/pink_puffball_1",
+      "y": 180
+    },
+    "facing=south,amount=2": {
+      "model": "dreamlands:block/pink_puffball_2",
+      "y": 180
+    },
+    "facing=west,amount=1": {
+      "model": "dreamlands:block/pink_puffball_1",
+      "y": 270
+    },
+    "facing=west,amount=2": {
+      "model": "dreamlands:block/pink_puffball_2",
+      "y": 270
+    }
+  }
+}

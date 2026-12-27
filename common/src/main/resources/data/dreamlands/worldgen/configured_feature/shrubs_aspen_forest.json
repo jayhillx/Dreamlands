@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "dreamlands:dreamy_shrub_checked",
+    "features": [
+      {
+        "chance": 1.0,
+        "feature": "dreamlands:dreamy_shrub_checked"
+      }
+    ]
+  }
+}

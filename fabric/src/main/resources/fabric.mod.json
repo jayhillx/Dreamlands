@@ -16,16 +16,10 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.mysticsbiomes.fabric.MysticsBiomesFabric"
+			"com.dreamlands.fabric.DreamlandsFabric"
 		],
 		"client": [
-			"com.mysticsbiomes.fabric.MysticsBiomesFabric"
-		],
-		"terrablender": [
-			"com.mysticsbiomes.fabric.MysticsBiomesFabric"
-		],
-		"jei_mod_plugin": [
-			"com.mysticsbiomes.integration.jei.MysticJeiPlugin"
+			"com.dreamlands.fabric.DreamlandsFabric"
 		]
 	},
 	"mixins": [
@@ -35,8 +29,7 @@
 	"depends": {
 		"java": ">=17",
 		"minecraft": "~${minecraft_version}",
-		"fabricloader": ">=${fabric_loader_version}",
-		"terrablender": ">=${terrablender_version}"
+		"fabricloader": ">=${fabric_loader_version}"
 	},
 	"accessWidener": "${mod_id}.accesswidener"
 }

@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_pink_hyacinth": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dreamlands:pink_hyacinth"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "dreamlands:pink_dye_from_pink_hyacinth"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_pink_hyacinth",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "dreamlands:pink_dye_from_pink_hyacinth"
+    ]
+  },
+  "sends_telemetry_event": false
+}

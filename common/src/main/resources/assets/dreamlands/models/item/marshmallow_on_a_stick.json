@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dreamlands:item/marshmallow_on_a_stick"
+  },
+  "overrides": [
+    {
+      "model": "dreamlands:item/toasted_marshmallow_on_a_stick",
+      "predicate": {
+        "dreamlands:state": 1.0
+      }
+    },
+    {
+      "model": "dreamlands:item/burnt_marshmallow_on_a_stick",
+      "predicate": {
+        "dreamlands:state": 2.0
+      }
+    }
+  ]
+}

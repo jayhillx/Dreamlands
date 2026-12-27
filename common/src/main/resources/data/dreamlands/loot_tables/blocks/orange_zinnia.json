@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "conditions": [
+                {
+                  "block": "dreamlands:orange_zinnia",
+                  "condition": "minecraft:block_state_property",
+                  "properties": {
+                    "amount": "1"
+                  }
+                }
+              ],
+              "count": 1.0,
+              "function": "minecraft:set_count"
+            },
+            {
+              "add": false,
+              "conditions": [
+                {
+                  "block": "dreamlands:orange_zinnia",
+                  "condition": "minecraft:block_state_property",
+                  "properties": {
+                    "amount": "2"
+                  }
+                }
+              ],
+              "count": 2.0,
+              "function": "minecraft:set_count"
+            },
+            {
+              "function": "minecraft:explosion_decay"
+            }
+          ],
+          "name": "dreamlands:orange_zinnia"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "dreamlands:blocks/orange_zinnia"
+}

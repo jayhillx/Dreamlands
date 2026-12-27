@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "dreamlands:purple_dye_from_violets"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_violets": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dreamlands:violets"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_violets",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "dreamlands:purple_dye_from_violets"
+    ]
+  },
+  "sends_telemetry_event": false
+}

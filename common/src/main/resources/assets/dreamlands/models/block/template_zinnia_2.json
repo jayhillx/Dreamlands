@@ -1,0 +1,279 @@
+{
+	"ambientocclusion": false,
+	"textures": {
+		"stem0": "dreamlands:block/zinnia_stem",
+		"stem2": "dreamlands:block/zinnia_stem_variant2",
+		"center": "dreamlands:block/zinnia_flower_center",
+		"particle": "#flower_layer1"
+	},
+	"elements": [
+		{
+			"from": [-5, 0, 12],
+			"to": [13, 16, 12],
+			"shade": false,
+			"rotation": {"angle": 45, "axis": "y", "origin": [4, 0, 12]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#stem0"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#stem0"}
+			}
+		},
+		{
+			"from": [4, 0, 3],
+			"to": [4, 16, 21],
+			"shade": false,
+			"rotation": {"angle": 45, "axis": "y", "origin": [4, 0, 12]},
+			"faces": {
+				"east": {"uv": [0, 0, 16, 16], "texture": "#stem0"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#stem0"}
+			}
+		},
+		{
+			"from": [2.5, 11.1, 10.5],
+			"to": [5.5, 12.1, 13.5],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [-4, 0, 4]},
+			"faces": {
+				"north": {"uv": [8, 1, 11, 2], "texture": "#flower_layer1"},
+				"east": {"uv": [8, 1, 11, 2], "texture": "#flower_layer1"},
+				"south": {"uv": [8, 1, 11, 2], "texture": "#flower_layer1"},
+				"west": {"uv": [8, 1, 11, 2], "texture": "#flower_layer1"},
+				"up": {"uv": [5, 1, 8, 4], "texture": "#flower_layer1"},
+				"down": {"uv": [8, 1, 11, 4], "texture": "#flower_layer1"}
+			}
+		},
+		{
+			"from": [2, 12.2, 10],
+			"to": [6, 12.2, 14],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [-4, 0, 4]},
+			"faces": {
+				"up": {"uv": [9, 9, 13, 13], "texture": "#center"}
+			}
+		},
+		{
+			"from": [2, 12.4, 10],
+			"to": [6, 12.4, 14],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [-4, 0, 4]},
+			"faces": {
+				"up": {"uv": [9, 3, 13, 7], "texture": "#center"}
+			}
+		},
+		{
+			"from": [0, 11, 8],
+			"to": [8, 12, 16],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [-4, 0, 4]},
+			"faces": {
+				"north": {"uv": [12, 5, 4, 6], "texture": "#flower_layer1"},
+				"east": {"uv": [13, 6, 12, 14], "rotation": 90, "texture": "#flower_layer1"},
+				"south": {"uv": [4, 14, 12, 15], "texture": "#flower_layer1"},
+				"west": {"uv": [4, 6, 3, 14], "rotation": 270, "texture": "#flower_layer1"},
+				"up": {"uv": [4, 6, 12, 14], "texture": "#flower_layer1"}
+			}
+		},
+		{
+			"from": [0, 10, 8],
+			"to": [8, 11, 16],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [-4, 0, 4]},
+			"faces": {
+				"north": {"uv": [12, 1, 4, 2], "texture": "#flower_layer2"},
+				"east": {"uv": [12, 2, 13, 10], "rotation": 90, "texture": "#flower_layer2"},
+				"south": {"uv": [4, 10, 12, 11], "texture": "#flower_layer2"},
+				"west": {"uv": [3, 2, 4, 10], "rotation": 270, "texture": "#flower_layer2"},
+				"up": {"uv": [4, 2, 12, 10], "texture": "#flower_layer2"}
+			}
+		},
+		{
+			"from": [-5, 9, 12],
+			"to": [13, 11, 12],
+			"shade": false,
+			"rotation": {"angle": 45, "axis": "y", "origin": [4, 0, 12]},
+			"faces": {
+				"north": {"uv": [0, 13, 16, 15], "texture": "#flower_layer2"},
+				"south": {"uv": [0, 13, 16, 15], "texture": "#flower_layer2"}
+			}
+		},
+		{
+			"from": [4, 9, 3],
+			"to": [4, 11, 21],
+			"shade": false,
+			"rotation": {"angle": 45, "axis": "y", "origin": [4, 0, 12]},
+			"faces": {
+				"east": {"uv": [0, 13, 16, 15], "texture": "#flower_layer2"},
+				"west": {"uv": [0, 13, 16, 15], "texture": "#flower_layer2"}
+			}
+		},
+		{
+			"from": [4, 9, 12],
+			"to": [4, 11, 16],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 0, 12]},
+			"faces": {
+				"west": {"uv": [8, 13, 12, 15], "texture": "#flower_layer2"}
+			}
+		},
+		{
+			"from": [4, 9, 12],
+			"to": [8, 11, 12],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 0, 12]},
+			"faces": {
+				"south": {"uv": [8, 13, 12, 15], "texture": "#flower_layer2"}
+			}
+		},
+		{
+			"from": [4, 9, 8],
+			"to": [4, 11, 12],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 0, 12]},
+			"faces": {
+				"east": {"uv": [8, 13, 12, 15], "texture": "#flower_layer2"}
+			}
+		},
+		{
+			"from": [0, 9, 12],
+			"to": [4, 11, 12],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [4, 0, 12]},
+			"faces": {
+				"north": {"uv": [8, 13, 12, 15], "texture": "#flower_layer2"}
+			}
+		},
+		{
+			"from": [4, 0, 4],
+			"to": [22, 16, 4],
+			"shade": false,
+			"rotation": {"angle": 45, "axis": "y", "origin": [13, 0, 4]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#stem2"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#stem2"}
+			}
+		},
+		{
+			"from": [13, 0, -5],
+			"to": [13, 16, 13],
+			"shade": false,
+			"rotation": {"angle": 45, "axis": "y", "origin": [13, 0, 4]},
+			"faces": {
+				"east": {"uv": [0, 0, 16, 16], "texture": "#stem2"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#stem2"}
+			}
+		},
+		{
+			"from": [11.5, 9.1, 2.5],
+			"to": [14.5, 10.1, 5.5],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -2, 0]},
+			"faces": {
+				"north": {"uv": [8, 1, 11, 2], "texture": "#flower_layer1"},
+				"east": {"uv": [8, 1, 11, 2], "texture": "#flower_layer1"},
+				"south": {"uv": [8, 1, 11, 2], "texture": "#flower_layer1"},
+				"west": {"uv": [8, 1, 11, 2], "texture": "#flower_layer1"},
+				"up": {"uv": [5, 1, 8, 4], "texture": "#flower_layer1"},
+				"down": {"uv": [8, 1, 11, 4], "texture": "#flower_layer1"}
+			}
+		},
+		{
+			"from": [11, 10.2, 2],
+			"to": [15, 10.2, 6],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -2, 0]},
+			"faces": {
+				"up": {"uv": [9, 9, 13, 13], "texture": "#center"}
+			}
+		},
+		{
+			"from": [11, 10.4, 2],
+			"to": [15, 10.4, 6],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -2, 0]},
+			"faces": {
+				"up": {"uv": [9, 3, 13, 7], "texture": "#center"}
+			}
+		},
+		{
+			"from": [9, 9, 0],
+			"to": [17, 10, 8],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -2, 0]},
+			"faces": {
+				"north": {"uv": [12, 5, 4, 6], "texture": "#flower_layer1"},
+				"east": {"uv": [13, 6, 12, 14], "rotation": 90, "texture": "#flower_layer1"},
+				"south": {"uv": [4, 14, 12, 15], "texture": "#flower_layer1"},
+				"west": {"uv": [4, 6, 3, 14], "rotation": 270, "texture": "#flower_layer1"},
+				"up": {"uv": [4, 6, 12, 14], "texture": "#flower_layer1"}
+			}
+		},
+		{
+			"from": [9, 8, 0],
+			"to": [17, 9, 8],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -2, 0]},
+			"faces": {
+				"north": {"uv": [12, 1, 4, 2], "texture": "#flower_layer2"},
+				"east": {"uv": [12, 2, 13, 10], "rotation": 90, "texture": "#flower_layer2"},
+				"south": {"uv": [4, 10, 12, 11], "texture": "#flower_layer2"},
+				"west": {"uv": [3, 2, 4, 10], "rotation": 270, "texture": "#flower_layer2"},
+				"up": {"uv": [4, 2, 12, 10], "texture": "#flower_layer2"}
+			}
+		},
+		{
+			"from": [4, 7, 4],
+			"to": [22, 9, 4],
+			"shade": false,
+			"rotation": {"angle": 45, "axis": "y", "origin": [13, -2, 4]},
+			"faces": {
+				"north": {"uv": [0, 13, 16, 15], "texture": "#flower_layer2"},
+				"south": {"uv": [0, 13, 16, 15], "texture": "#flower_layer2"}
+			}
+		},
+		{
+			"from": [13, 7, -5],
+			"to": [13, 9, 13],
+			"shade": false,
+			"rotation": {"angle": 45, "axis": "y", "origin": [13, -2, 4]},
+			"faces": {
+				"east": {"uv": [0, 13, 16, 15], "texture": "#flower_layer2"},
+				"west": {"uv": [0, 13, 16, 15], "texture": "#flower_layer2"}
+			}
+		},
+		{
+			"from": [13, 7, 4],
+			"to": [13, 9, 8],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [13, -2, 4]},
+			"faces": {
+				"west": {"uv": [8, 13, 12, 15], "texture": "#flower_layer2"}
+			}
+		},
+		{
+			"from": [13, 7, 4],
+			"to": [17, 9, 4],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [13, -2, 4]},
+			"faces": {
+				"south": {"uv": [8, 13, 12, 15], "texture": "#flower_layer2"}
+			}
+		},
+		{
+			"from": [13, 7, 0],
+			"to": [13, 9, 4],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [13, -2, 4]},
+			"faces": {
+				"east": {"uv": [8, 13, 12, 15], "texture": "#flower_layer2"}
+			}
+		},
+		{
+			"from": [9, 7, 4],
+			"to": [13, 9, 4],
+			"shade": false,
+			"rotation": {"angle": 0, "axis": "y", "origin": [13, -2, 4]},
+			"faces": {
+				"north": {"uv": [8, 13, 12, 15], "texture": "#flower_layer2"}
+			}
+		}
+	]
+}

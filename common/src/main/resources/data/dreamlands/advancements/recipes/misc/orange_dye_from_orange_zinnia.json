@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_orange_zinnia": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dreamlands:orange_zinnia"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "dreamlands:orange_dye_from_orange_zinnia"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_orange_zinnia",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "dreamlands:orange_dye_from_orange_zinnia"
+    ]
+  },
+  "sends_telemetry_event": false
+}

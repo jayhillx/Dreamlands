@@ -1,0 +1,7 @@
+{
+  "parent": "dreamlands:block/template_shrub_variant",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "plant": "dreamlands:block/catnip_bush_plant"
+  }
+}

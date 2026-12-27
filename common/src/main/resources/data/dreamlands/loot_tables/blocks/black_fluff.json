@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dreamlands:black_fluff"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "dreamlands:blocks/black_fluff"
+}

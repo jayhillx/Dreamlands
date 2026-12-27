@@ -1,0 +1,65 @@
+{
+  "carvers": {},
+  "downfall": 0.5,
+  "effects": {
+    "fog_color": 13299180,
+    "foliage_color": 8489287,
+    "grass_color": 8489287,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "sky_color": 9883614,
+    "water_color": 8114614,
+    "water_fog_color": 11658705
+  },
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "dreamlands:patch_dreamy_grass",
+      "dreamlands:patch_catnip_bush",
+      "dreamlands:patch_pink_clovers",
+      "dreamlands:flower_pink_zinnia",
+      "dreamlands:flower_magenta_zinnia",
+      "dreamlands:flower_red_zinnia",
+      "dreamlands:flower_orange_zinnia",
+      "dreamlands:flower_white_zinnia"
+    ]
+  ],
+  "has_precipitation": true,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [
+      {
+        "type": "dreamlands:cat_villager",
+        "maxCount": 8,
+        "minCount": 4,
+        "weight": 80
+      },
+      {
+        "type": "minecraft:rabbit",
+        "maxCount": 8,
+        "minCount": 4,
+        "weight": 100
+      }
+    ],
+    "misc": [],
+    "monster": [],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.7
+}

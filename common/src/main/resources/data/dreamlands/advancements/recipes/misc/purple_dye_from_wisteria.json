@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "dreamlands:purple_dye_from_wisteria"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_wisteria": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dreamlands:wisteria"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_wisteria",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "dreamlands:purple_dye_from_wisteria"
+    ]
+  },
+  "sends_telemetry_event": false
+}

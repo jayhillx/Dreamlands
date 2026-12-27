@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_magenta_zinnia": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dreamlands:magenta_zinnia"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "dreamlands:magenta_dye_from_magenta_zinnia"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_magenta_zinnia",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "dreamlands:magenta_dye_from_magenta_zinnia"
+    ]
+  },
+  "sends_telemetry_event": false
+}

@@ -16,7 +16,7 @@ pluginManagement.repositories {
     }
 }
 
-rootProject.name = "template"
+rootProject.name = "dreamlands"
 
 project(":common").name = "Common"
 project(":forge").name = "Forge"

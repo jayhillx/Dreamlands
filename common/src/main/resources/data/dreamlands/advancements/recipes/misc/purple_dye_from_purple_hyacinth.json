@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_purple_hyacinth": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "dreamlands:purple_hyacinth"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "dreamlands:purple_dye_from_purple_hyacinth"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_purple_hyacinth",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "dreamlands:purple_dye_from_purple_hyacinth"
+    ]
+  },
+  "sends_telemetry_event": false
+}
